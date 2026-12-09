@@ -3,4 +3,4 @@ https://greasyfork.org/en/scripts/551169-optimized-bar-i-suite-2
 # Notes app (Invocing, Processing and Other)
 https://greasyfork.org/en/scripts/573108-bar-i-client-notes
 # AutoReport 2 copy data
-REMOVE https://greasyfork.org/en/scripts/603981-bar-i-full-report-copy
+remove https://greasyfork.org/en/scripts/603981-bar-i-full-report-copy
