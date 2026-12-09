@@ -4,5 +4,6 @@ https://greasyfork.org/en/scripts/551169-optimized-bar-i-suite-2
 https://greasyfork.org/en/scripts/573108-bar-i-client-notes
 # AutoReport 2 copy data
 https://greasyfork.org/en/scripts/603981-bar-i-full-report-copy
-
+# Script Manager
+https://greasyfork.org/en/scripts/610014-bar-i-script-manager
 #to remove a script... add "remove" at begining of line
