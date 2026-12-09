@@ -3,4 +3,6 @@ https://greasyfork.org/en/scripts/551169-optimized-bar-i-suite-2
 # Notes app (Invocing, Processing and Other)
 https://greasyfork.org/en/scripts/573108-bar-i-client-notes
 # AutoReport 2 copy data
-remove https://greasyfork.org/en/scripts/603981-bar-i-full-report-copy
+https://greasyfork.org/en/scripts/603981-bar-i-full-report-copy
+
+#to remove a script... add "remove" at begining of line
